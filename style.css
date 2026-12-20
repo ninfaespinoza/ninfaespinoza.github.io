@@ -331,7 +331,7 @@ a { color: var(--accent); }
 /* ---------- 7. SECCION "ABOUT" ---------- */
 .about-layout {
   display: grid;
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: 400px 1fr;
   gap: 3rem;
   align-items: start;
 }
@@ -344,7 +344,7 @@ a { color: var(--accent); }
 /* En pantallas angostas (celular), una sola columna */
 @media (max-width: 760px) {
   .about-layout { grid-template-columns: 1fr; }
-  .portrait { max-width: 320px; }
+  .portrait { max-width: 400px; }
 }
 
 /* ---------- 8. CV ---------- */
